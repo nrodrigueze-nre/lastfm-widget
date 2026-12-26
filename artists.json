@@ -14,6 +14,7 @@
 "g": "rock"
 },
 "Alberto Stylee": {
+"c": "PR",
 "g": "reggaeton"
 },
 "Alci Acosta": {
@@ -36,6 +37,7 @@
 },
 "Antonio González Ríos": {},
 "Antônio Carlos Jobim": {
+"c": "BR",
 "g": "bossa nova"
 },
 "Avicii": {
@@ -51,6 +53,7 @@
 "g": "pop"
 },
 "Binomio de Oro de América": {
+"c": "CO",
 "g": "vallenato"
 },
 "Black": {
@@ -58,6 +61,7 @@
 "g": "pop"
 },
 "Black Eyed Peas": {
+"c": "US",
 "g": "hip-hop"
 },
 "Blu Cantrell": {
@@ -65,6 +69,7 @@
 "g": "rnb"
 },
 "Boards of Canada": {
+"c": "GB",
 "g": "ambient"
 },
 "Bob Marley & The Wailers": {
@@ -102,6 +107,7 @@
 "g": "electronic"
 },
 "Carin León": {
+"c": "",
 "g": ""
 },
 "Carlos Gardel": {
@@ -159,6 +165,7 @@
 "g": "salsa"
 },
 "Eurythmics": {
+"c": "GB",
 "g": "new wave"
 },
 "FITO PÁEZ": {
@@ -176,9 +183,11 @@
 "g": "electronic"
 },
 "Grupo Niche": {
+"c": "CO",
 "g": "salsa"
 },
 "Hemlocke Springs": {
+"c": "",
 "g": "indie pop"
 },
 "Héctor Lavoe": {
@@ -219,6 +228,7 @@
 "g": "electronic"
 },
 "Kim Gordon": {
+"c": "US",
 "g": "noise rock"
 },
 "Lady Gaga": {
@@ -239,6 +249,7 @@
 "g": "singer-songwriter"
 },
 "Loquillo": {
+"c": "ES",
 "g": "rock"
 },
 "Los Pericos": {
@@ -273,6 +284,7 @@
 "g": "salsa"
 },
 "Pedro Capó": {
+"c": "PR",
 "g": "pop"
 },
 "Pet Shop Boys": {
@@ -341,6 +353,7 @@
 "g": "soul"
 },
 "Tinashe": {
+"c": "US",
 "g": "rnb"
 },
 "Titãs": {
@@ -355,6 +368,7 @@
 "g": "rock"
 },
 "Ultraje A Rigor": {
+"c": "BR",
 "g": "rock"
 },
 "Wilfrido Vargas": {
