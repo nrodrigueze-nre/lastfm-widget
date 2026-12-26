@@ -26,6 +26,7 @@
 "g": "reggaeton"
 },
 "Alex Gaudino": {
+"c": "IT",
 "g": "house"
 },
 "Alkilados": {
@@ -101,9 +102,11 @@
 "g": "pop"
 },
 "Calle 13": {
+"c": "PR",
 "g": "reggaeton"
 },
 "Calvin Harris": {
+"c": "",
 "g": "electronic"
 },
 "Carin León": {
@@ -136,12 +139,14 @@
 "g": "brazilian funk"
 },
 "Daddy Yankee": {
+"c": "PR",
 "g": "reggaeton"
 },
 "David Bowie": {
 "g": "glam rock"
 },
 "David Guetta": {
+"c": "FR",
 "g": "house"
 },
 "Diego Torres": {
@@ -156,9 +161,11 @@
 "g": "reggaeton"
 },
 "Dua Lipa": {
+"c": "GB",
 "g": "pop"
 },
 "El David Aguilar": {
+"c": "MX",
 "g": "folk"
 },
 "El Gran Combo De Puerto Rico": {
@@ -180,6 +187,7 @@
 "g": "salsa"
 },
 "Gorillaz": {
+"c": "",
 "g": "electronic"
 },
 "Grupo Niche": {
@@ -195,6 +203,9 @@
 },
 "J Balvin": {
 "g": "reggaeton"
+},
+"Jane’s Addiction": {
+"g": "alternative rock"
 },
 "Jmilton": {
 "g": "brazil"
@@ -214,6 +225,7 @@
 "g": ""
 },
 "Juanes": {
+"c": "CO",
 "g": "pop"
 },
 "Justin Timberlake": {
@@ -239,6 +251,7 @@
 "g": "rock argentino"
 },
 "Legião Urbana": {
+"c": "BR",
 "g": "rock"
 },
 "Lenar": {
@@ -251,6 +264,17 @@
 "Loquillo": {
 "c": "ES",
 "g": "rock"
+},
+"Los Auténticos Decadentes": {
+"g": "rock argentino"
+},
+"Los Brincos": {
+"c": "ES",
+"g": "rock"
+},
+"Los Chalchaleros": {
+"c": "AR",
+"g": "folklore argentino"
 },
 "Los Pericos": {
 "g": "reggae"
@@ -265,7 +289,11 @@
 "g": "rock"
 },
 "Marc Anthony": {
+"c": "US",
 "g": "salsa"
+},
+"Mercedes Sosa": {
+"g": "argentina"
 },
 "Michael Jackson": {
 "g": "pop"
@@ -274,9 +302,11 @@
 "g": "corridos tumbados"
 },
 "Nine Inch Nails": {
+"c": "US",
 "g": "industrial"
 },
 "Omar Courtz": {
+"c": "PR",
 "g": "reggaeton"
 },
 "Oscar D'León": {
@@ -316,6 +346,9 @@
 "c": "GT",
 "g": "pop"
 },
+"Rihanna": {
+"g": "pop"
+},
 "Romeo Santos": {
 "c": "US",
 "g": "bachata"
@@ -328,6 +361,10 @@
 },
 "Shakira": {
 "g": "pop"
+},
+"Sidestepper": {
+"c": "CO",
+"g": "electronic"
 },
 "Soda Stereo": {
 "g": "rock argentino"
@@ -362,6 +399,9 @@
 "Totó La Momposina": {
 "c": "CO",
 "g": "cumbia"
+},
+"Toño Fuentes": {
+"g": ""
 },
 "U2": {
 "c": "IE",
