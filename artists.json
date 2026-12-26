@@ -83,6 +83,7 @@
 "g": "reggae"
 },
 "Bob Sinclar": {
+"c": "FR",
 "g": "house"
 },
 "Bon Jovi": {
@@ -133,6 +134,7 @@
 "g": "vallenato"
 },
 "Celia Cruz": {
+"c": "CU",
 "g": "salsa"
 },
 "Chayanne": {
@@ -147,7 +149,11 @@
 "c": "US",
 "g": "classic rock"
 },
+"Cliff Richard": {
+"g": "pop"
+},
 "Coldplay": {
+"c": "GB",
 "g": "rock"
 },
 "DJ Ikeraus": {
@@ -203,6 +209,7 @@
 "g": "rock argentino"
 },
 "Fiona Apple": {
+"c": "US",
 "g": "singer-songwriter"
 },
 "Fonseca": {
@@ -220,11 +227,16 @@
 "c": "CO",
 "g": "salsa"
 },
+"Guns N' Roses": {
+"c": "US",
+"g": "hard rock"
+},
 "Hemlocke Springs": {
 "c": "",
 "g": "indie pop"
 },
 "Héctor Lavoe": {
+"c": "PR",
 "g": "salsa"
 },
 "J Balvin": {
@@ -291,6 +303,7 @@
 "g": "rock"
 },
 "Lenar": {
+"c": "RU",
 "g": "rap"
 },
 "Litto Nebbia": {
@@ -327,6 +340,7 @@
 "g": "reggaeton"
 },
 "Maná": {
+"c": "MX",
 "g": "rock"
 },
 "Marc Anthony": {
@@ -334,6 +348,7 @@
 "g": "salsa"
 },
 "Mercedes Sosa": {
+"c": "AR",
 "g": "argentina"
 },
 "Michael Jackson": {
@@ -367,14 +382,20 @@
 "Pet Shop Boys": {
 "g": "synthpop"
 },
+"Piero": {
+"c": "IT",
+"g": "argentina"
+},
 "Pitbull": {
 "c": "US",
 "g": "hip-hop"
 },
 "Proyecto Uno": {
+"c": "US",
 "g": "merengue"
 },
 "Queen": {
+"c": "GB",
 "g": "classic rock"
 },
 "Raphy Leavitt Y Orquesta La Selecta": {
@@ -408,6 +429,7 @@
 "g": "salsa"
 },
 "Sergio Vargas": {
+"c": "DO",
 "g": "merengue"
 },
 "Shakira": {
@@ -434,6 +456,7 @@
 "g": "grunge"
 },
 "The Beatles": {
+"c": "GB",
 "g": "classic rock"
 },
 "The Cure": {
@@ -444,6 +467,7 @@
 "g": "salsa"
 },
 "The Rolling Stones": {
+"c": "GB",
 "g": "classic rock"
 },
 "Thompson Twins": {
@@ -451,6 +475,7 @@
 "g": "new wave"
 },
 "Tim Maia": {
+"c": "BR",
 "g": "soul"
 },
 "Tinashe": {
@@ -478,6 +503,7 @@
 "g": "rock"
 },
 "Wilfrido Vargas": {
+"c": "DO",
 "g": "merengue"
 },
 "Willie Colón": {
