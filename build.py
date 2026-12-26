@@ -20,7 +20,7 @@ ZONE = ZoneInfo("America/Vancouver")
 LASTFM = os.environ.get("LASTFM_URL", "https://ws.audioscrobbler.com/2.0/")
 BRAINZ = os.environ.get("BRAINZ_URL", "https://musicbrainz.org/ws/2/artist")
 AGENT = "lastfm-widget/1.0 (https://github.com/nrodrigueze-nre/lastfm-widget)"
-PERIODS = {"week": "7day", "month": "1month", "year": "12month", "all": "overall"}
+PERIODS = {"week": "7day", "month": "1month", "quarter": "3month", "half": "6month", "year": "12month", "all": "overall"}
 SHOWN = 8            # rows on a page of the widget
 DEEP = 40            # artists that count for genres and countries
 LOOKUP_SECONDS = 120 # time for new artists in one run; the next run goes on from there
@@ -178,6 +178,13 @@ def build(now, known, images):
     for key, span in (("week", 7), ("month", 30)):
         hours = Counter(t.hour for t in times if t.date() in days[-span:])
         data["p"][key]["hr"] = [hours[h] for h in range(24)]
+
+    # 90 and 180 days in steps of 6 days, so that both charts end today
+    steps = []
+    for i in range(30, 0, -1):
+        start, end = today + timedelta(days=1 - 6 * i), today + timedelta(days=7 - 6 * i)
+        steps.append([f"{start.day}/{start.month}", plays(start, end)])
+    data["p"]["half"]["act"], data["p"]["quarter"]["act"] = steps, steps[-15:]
 
     months, edge = [], today.replace(day=1)
     for _ in range(12):
