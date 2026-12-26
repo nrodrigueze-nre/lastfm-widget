@@ -407,6 +407,7 @@
 "g": "classic rock"
 },
 "Raphy Leavitt Y Orquesta La Selecta": {
+"c": "PR",
 "g": ""
 },
 "Rawayana": {
@@ -482,6 +483,9 @@
 "The Rolling Stones": {
 "c": "GB",
 "g": "classic rock"
+},
+"The Weeknd": {
+"g": "rnb"
 },
 "Thompson Twins": {
 "c": "GB",
