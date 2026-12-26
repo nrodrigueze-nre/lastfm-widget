@@ -1,8 +1,10 @@
 {
 "6YNTHMANE; LXGHTXNG": {
+"c": "",
 "g": ""
 },
 "Air Supply": {
+"c": "AU",
 "g": "soft rock"
 },
 "Alan Walker": {
@@ -213,6 +215,7 @@
 "g": "singer-songwriter"
 },
 "Fonseca": {
+"c": "CO",
 "g": "latin pop"
 },
 "Fruko Y Sus Tesos": {
@@ -328,6 +331,7 @@
 "g": "folklore argentino"
 },
 "Los Pericos": {
+"c": "AR",
 "g": "reggae"
 },
 "Luis Alberto Spinetta": {
@@ -339,6 +343,7 @@
 "g": "pop"
 },
 "Maluma": {
+"c": "CO",
 "g": "reggaeton"
 },
 "Maná": {
@@ -437,6 +442,7 @@
 "g": "merengue"
 },
 "Shakira": {
+"c": "CO",
 "g": "pop"
 },
 "Sia": {
