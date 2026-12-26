@@ -169,7 +169,7 @@ def build(now, known):
         try:
             if "g" not in entry:
                 entry["g"] = genre(artist)
-            if misses < 5:
+            if misses < 25:
                 entry["c"] = country(artist)
         except (RuntimeError, KeyError) as error:
             misses += 1
