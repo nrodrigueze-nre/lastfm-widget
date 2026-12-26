@@ -100,6 +100,37 @@ def genre(artist):
     return ""
 
 
+def artist_cover(artist, images):
+    """Last.fm gives no artist photos to apps, so this is the cover of the artist's top album."""
+    key = "artist|" + artist
+    if key not in images:
+        albums = many(lastfm("artist.getTopAlbums", artist=artist, autocorrect=1, limit=5).get("topalbums", {}).get("album"))
+        images[key] = next((c for c in map(cover, albums) if c), "")
+    return images[key]
+
+
+def track_cover(artist, track, images):
+    key = "track|" + artist + "|" + track
+    if key not in images:
+        try:
+            found = lastfm("track.getInfo", artist=artist, track=track, autocorrect=1).get("track", {})
+        except RuntimeError as error:
+            if "not found" not in str(error).lower():
+                raise
+            found = {}
+        images[key] = cover(found.get("album") or {})
+    return images[key] or artist_cover(artist, images)
+
+
+def pictured(function, *names):
+    """A missing cover never stops the run: the widget then draws an icon."""
+    try:
+        return function(*names)
+    except (RuntimeError, KeyError, TypeError) as error:
+        print("no cover:", error)
+        return ""
+
+
 def country(artist):
     time.sleep(1.1)  # MusicBrainz allows one request a second
     quoted = artist.replace("\\", "").replace('"', "")
@@ -110,7 +141,7 @@ def country(artist):
     return ""
 
 
-def build(now, known):
+def build(now, known, images):
     today = now.replace(hour=0, minute=0, second=0, microsecond=0)
     info = lastfm("user.getInfo", user=USER)["user"]
     since = datetime.fromtimestamp(int(info["registered"]["unixtime"]), ZONE)
@@ -159,6 +190,12 @@ def build(now, known):
     for key in PERIODS:
         data["p"][key]["tot"] = data["plays"] if key == "all" else sum(n for _, n in data["p"][key]["act"])
 
+    for key in PERIODS:
+        for t in data["p"][key]["tr"]:
+            t["i"] = pictured(track_cover, t["a"], t["n"], images)
+        for a in data["p"][key]["ar"]:
+            a["i"] = pictured(artist_cover, a["n"], images)
+
     # Genres and countries, weighed by plays
     wanted = list(dict.fromkeys(a["name"] for key in PERIODS for a in tops[key]))
     end, misses = time.monotonic() + LOOKUP_SECONDS, 0
@@ -194,7 +231,10 @@ if __name__ == "__main__":
     store = Path("artists.json")
     known = json.loads(store.read_text("utf-8")) if store.exists() else {}
     started = time.monotonic()
-    result = build(datetime.now(ZONE), known)
+    pictures = Path("images.json")
+    images = json.loads(pictures.read_text("utf-8")) if pictures.exists() else {}
+    result = build(datetime.now(ZONE), known, images)
+    pictures.write_text(json.dumps(images, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
     store.write_text(json.dumps(known, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
     Path("data.json").write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print("wrote data.json:", {k: v["tot"] for k, v in result["p"].items()}, "recent:", len(result["rec"]),
