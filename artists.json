@@ -98,6 +98,7 @@
 "g": "rnb"
 },
 "Britney Spears": {
+"c": "US",
 "g": "pop"
 },
 "Bruno Mars": {
@@ -105,6 +106,7 @@
 "g": "pop"
 },
 "CHUWI": {
+"c": "PR",
 "g": "salsa"
 },
 "Cabas": {
@@ -149,6 +151,7 @@
 "g": "rock"
 },
 "DJ Ikeraus": {
+"c": "BR",
 "g": "brazilian funk"
 },
 "Daddy Yankee": {
@@ -172,6 +175,7 @@
 "g": "vallenato"
 },
 "Don Omar": {
+"c": "PR",
 "g": "reggaeton"
 },
 "Donna Summer": {
@@ -187,6 +191,7 @@
 "g": "folk"
 },
 "El Gran Combo De Puerto Rico": {
+"c": "PR",
 "g": "salsa"
 },
 "Eurythmics": {
@@ -235,6 +240,7 @@
 "g": "alternative rock"
 },
 "Jmilton": {
+"c": "",
 "g": "brazil"
 },
 "Joe Arroyo": {
@@ -273,6 +279,7 @@
 "g": "noise rock"
 },
 "Lady Gaga": {
+"c": "US",
 "g": "pop"
 },
 "Las Pelotas": {
@@ -295,6 +302,7 @@
 "g": "rock"
 },
 "Los Auténticos Decadentes": {
+"c": "AR",
 "g": "rock argentino"
 },
 "Los Brincos": {
@@ -333,6 +341,7 @@
 "g": "pop"
 },
 "Natanael Cano": {
+"c": "",
 "g": "corridos tumbados"
 },
 "Nine Inch Nails": {
@@ -417,9 +426,11 @@
 "g": "llanera"
 },
 "Soda Stereo": {
+"c": "AR",
 "g": "rock argentino"
 },
 "Soundgarden": {
+"c": "US",
 "g": "grunge"
 },
 "The Beatles": {
@@ -447,6 +458,7 @@
 "g": "rnb"
 },
 "Titãs": {
+"c": "BR",
 "g": "rock"
 },
 "Totó La Momposina": {
@@ -477,12 +489,15 @@
 "g": "regional mexican"
 },
 "ZXKAI": {
+"c": "",
 "g": "phonk"
 },
 "flame runner": {
+"c": "DE",
 "g": "bounce funk"
 },
 "heapper; DJ Juanito": {
+"c": "",
 "g": ""
 },
 "ogryzek": {
