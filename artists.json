@@ -34,12 +34,17 @@
 "g": "reggaeton"
 },
 "Anitta": {
+"c": "BR",
 "g": "pop"
 },
 "Antonio González Ríos": {},
 "Antônio Carlos Jobim": {
 "c": "BR",
 "g": "bossa nova"
+},
+"Aretha Franklin": {
+"c": "US",
+"g": "soul"
 },
 "Avicii": {
 "c": "SE",
@@ -81,6 +86,7 @@
 "g": "house"
 },
 "Bon Jovi": {
+"c": "US",
 "g": "rock"
 },
 "Bonka": {
@@ -92,6 +98,10 @@
 "g": "rnb"
 },
 "Britney Spears": {
+"g": "pop"
+},
+"Bruno Mars": {
+"c": "US",
 "g": "pop"
 },
 "CHUWI": {
@@ -135,6 +145,9 @@
 "c": "US",
 "g": "classic rock"
 },
+"Coldplay": {
+"g": "rock"
+},
 "DJ Ikeraus": {
 "g": "brazilian funk"
 },
@@ -143,6 +156,7 @@
 "g": "reggaeton"
 },
 "David Bowie": {
+"c": "",
 "g": "glam rock"
 },
 "David Guetta": {
@@ -159,6 +173,10 @@
 },
 "Don Omar": {
 "g": "reggaeton"
+},
+"Donna Summer": {
+"c": "US",
+"g": "disco"
 },
 "Dua Lipa": {
 "c": "GB",
@@ -178,6 +196,9 @@
 "FITO PÁEZ": {
 "c": "AR",
 "g": "rock argentino"
+},
+"Fiona Apple": {
+"g": "singer-songwriter"
 },
 "Fonseca": {
 "g": "latin pop"
@@ -202,9 +223,15 @@
 "g": "salsa"
 },
 "J Balvin": {
+"c": "CO",
 "g": "reggaeton"
 },
+"James Brown": {
+"c": "US",
+"g": "funk"
+},
 "Jane’s Addiction": {
+"c": "US",
 "g": "alternative rock"
 },
 "Jmilton": {
@@ -219,6 +246,7 @@
 "g": "vallenato"
 },
 "Juan Luis Guerra 4.40": {
+"c": "DO",
 "g": "merengue"
 },
 "Juan d’Arienzo": {
@@ -237,6 +265,7 @@
 "g": "reggaeton"
 },
 "Kelela": {
+"c": "US",
 "g": "electronic"
 },
 "Kim Gordon": {
@@ -279,7 +308,11 @@
 "Los Pericos": {
 "g": "reggae"
 },
+"Luis Alberto Spinetta": {
+"g": "rock argentino"
+},
 "Madonna": {
+"c": "US",
 "g": "pop"
 },
 "Maluma": {
@@ -296,6 +329,7 @@
 "g": "argentina"
 },
 "Michael Jackson": {
+"c": "US",
 "g": "pop"
 },
 "Natanael Cano": {
@@ -313,6 +347,10 @@
 "c": "VE",
 "g": "salsa"
 },
+"Pablo Milanés": {
+"c": "CU",
+"g": "trova"
+},
 "Pedro Capó": {
 "c": "PR",
 "g": "pop"
@@ -321,6 +359,7 @@
 "g": "synthpop"
 },
 "Pitbull": {
+"c": "US",
 "g": "hip-hop"
 },
 "Proyecto Uno": {
@@ -346,6 +385,9 @@
 "c": "GT",
 "g": "pop"
 },
+"Ricchi e poveri": {
+"g": "italian"
+},
 "Rihanna": {
 "g": "pop"
 },
@@ -362,12 +404,23 @@
 "Shakira": {
 "g": "pop"
 },
+"Sia": {
+"c": "AU",
+"g": "indie"
+},
 "Sidestepper": {
 "c": "CO",
 "g": "electronic"
 },
+"Simón Díaz": {
+"c": "VE",
+"g": "llanera"
+},
 "Soda Stereo": {
 "g": "rock argentino"
+},
+"Soundgarden": {
+"g": "grunge"
 },
 "The Beatles": {
 "g": "classic rock"
@@ -401,6 +454,7 @@
 "g": "cumbia"
 },
 "Toño Fuentes": {
+"c": "CO",
 "g": ""
 },
 "U2": {
