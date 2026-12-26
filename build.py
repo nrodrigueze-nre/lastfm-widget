@@ -23,17 +23,17 @@ AGENT = "lastfm-widget/1.0 (https://github.com/nrodrigueze-nre/lastfm-widget)"
 PERIODS = {"week": "7day", "month": "1month", "year": "12month", "all": "overall"}
 SHOWN = 8            # rows on a page of the widget
 DEEP = 40            # artists that count for genres and countries
-NEW_ARTISTS = 60     # artists looked up in one run, so that the first runs stay short
+LOOKUP_SECONDS = 120 # time for new artists in one run; the next run goes on from there
 NO_COVER = "2a96cbd8b46e442fc41c2b86b821562f"  # Last.fm's grey star
 DULL = {"seen live", "favorites", "favourites", "spanish", "espanol", "latin", "latino", "all", "male vocalists",
         "female vocalists", "music", "under 2000 listeners", "colombia", "mexico", "puerto rico", "venezuela"}
 
 
-def get(url, params, tries=3):
+def get(url, params, tries=3, wait=30):
     request = urllib.request.Request(url + "?" + urllib.parse.urlencode(params), headers={"User-Agent": AGENT})
     for attempt in range(tries):
         try:
-            with urllib.request.urlopen(request, timeout=30) as reply:
+            with urllib.request.urlopen(request, timeout=wait) as reply:
                 return json.load(reply)
         except urllib.error.HTTPError as error:
             if error.code < 500 and error.code != 429:
@@ -91,23 +91,23 @@ def recent_month(start):
     return times
 
 
-def facts(artist, known):
-    """Genre and country of an artist, kept in artists.json."""
-    entry = {"g": "", "c": ""}
+def genre(artist):
     tags = many(lastfm("artist.getTopTags", artist=artist, autocorrect=1).get("toptags", {}).get("tag"))
     for tag in tags[:10]:
         label = plain(tag["name"])
         if label not in DULL and label != plain(artist) and not label[:1].isdigit():
-            entry["g"] = label
-            break
+            return label
+    return ""
+
+
+def country(artist):
     time.sleep(1.1)  # MusicBrainz allows one request a second
     quoted = artist.replace("\\", "").replace('"', "")
-    found = get(BRAINZ, {"query": f'artist:"{quoted}"', "fmt": "json", "limit": 3}).get("artists", [])
+    found = get(BRAINZ, {"query": f'artist:"{quoted}"', "fmt": "json", "limit": 3}, tries=1, wait=8).get("artists", [])
     for match in found:
         if int(match.get("score", 0)) >= 90 and match.get("country"):
-            entry["c"] = match["country"]
-            break
-    known[artist] = entry
+            return match["country"]
+    return ""
 
 
 def build(now, known):
@@ -161,10 +161,18 @@ def build(now, known):
 
     # Genres and countries, weighed by plays
     wanted = list(dict.fromkeys(a["name"] for key in PERIODS for a in tops[key]))
-    for artist in [a for a in wanted if a not in known][:NEW_ARTISTS]:
+    end, misses = time.monotonic() + LOOKUP_SECONDS, 0
+    for artist in [a for a in wanted if len(known.get(a, {})) < 2]:  # kept in artists.json
+        if time.monotonic() > end:
+            break
+        entry = known.setdefault(artist, {})
         try:
-            facts(artist, known)
+            if "g" not in entry:
+                entry["g"] = genre(artist)
+            if misses < 5:
+                entry["c"] = country(artist)
         except (RuntimeError, KeyError) as error:
+            misses += 1
             print("skipped one artist:", error)
     for key in PERIODS:
         for field, name in (("g", "ge"), ("c", "co")):
@@ -183,7 +191,9 @@ if __name__ == "__main__":
         sys.exit("The secret LASTFM_API_KEY is missing: add it under Settings > Secrets and variables > Actions.")
     store = Path("artists.json")
     known = json.loads(store.read_text("utf-8")) if store.exists() else {}
+    started = time.monotonic()
     result = build(datetime.now(ZONE), known)
     store.write_text(json.dumps(known, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
     Path("data.json").write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    print("wrote data.json:", {k: v["tot"] for k, v in result["p"].items()}, "recent:", len(result["rec"]))
+    print("wrote data.json:", {k: v["tot"] for k, v in result["p"].items()}, "recent:", len(result["rec"]),
+          "artists known:", len(known), "seconds:", round(time.monotonic() - started))
