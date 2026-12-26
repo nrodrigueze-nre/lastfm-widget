@@ -1,7 +1,7 @@
 name: Update listening data
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     paths: [build.py, .github/workflows/update.yml]
