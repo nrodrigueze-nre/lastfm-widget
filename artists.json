@@ -6,6 +6,7 @@
 "g": "soft rock"
 },
 "Alan Walker": {
+"c": "NO",
 "g": "electronic"
 },
 "Alanis Morissette": {
@@ -19,12 +20,14 @@
 "g": "boleros"
 },
 "Aldo Ranks": {
+"c": "PA",
 "g": "reggaeton"
 },
 "Alex Gaudino": {
 "g": "house"
 },
 "Alkilados": {
+"c": "CO",
 "g": "reggaeton"
 },
 "Anitta": {
@@ -35,9 +38,11 @@
 "g": "bossa nova"
 },
 "Avicii": {
+"c": "SE",
 "g": "house"
 },
 "Bad Bunny": {
+"c": "PR",
 "g": "reggaeton"
 },
 "Becky G": {
@@ -47,6 +52,7 @@
 "g": "vallenato"
 },
 "Black": {
+"c": "GB",
 "g": "pop"
 },
 "Black Eyed Peas": {
@@ -59,6 +65,7 @@
 "g": "ambient"
 },
 "Bob Marley & The Wailers": {
+"c": "JM",
 "g": "reggae"
 },
 "Bob Sinclar": {
@@ -68,9 +75,11 @@
 "g": "rock"
 },
 "Bonka": {
+"c": "CO",
 "g": "tropipop"
 },
 "Boyz II Men": {
+"c": "US",
 "g": "rnb"
 },
 "Britney Spears": {
@@ -101,12 +110,14 @@
 "g": "salsa"
 },
 "Chayanne": {
+"c": "PR",
 "g": "latin pop"
 },
 "Cheka": {
 "g": "reggaeton"
 },
 "Chicago": {
+"c": "US",
 "g": "classic rock"
 },
 "DJ Ikeraus": {
@@ -122,6 +133,7 @@
 "g": "house"
 },
 "Diego Torres": {
+"c": "AR",
 "g": "pop"
 },
 "Diomedes Díaz": {
@@ -149,6 +161,7 @@
 "g": "latin pop"
 },
 "Fruko Y Sus Tesos": {
+"c": "CO",
 "g": "salsa"
 },
 "Gorillaz": {
@@ -189,6 +202,7 @@
 "g": "pop"
 },
 "KAROL G": {
+"c": "CO",
 "g": "reggaeton"
 },
 "Kelela": {
@@ -243,6 +257,7 @@
 "g": "reggaeton"
 },
 "Oscar D'León": {
+"c": "VE",
 "g": "salsa"
 },
 "Pedro Capó": {
@@ -270,9 +285,11 @@
 "g": "jazz"
 },
 "Raúl Paz": {
+"c": "CU",
 "g": "cuba"
 },
 "Ricardo Arjona": {
+"c": "GT",
 "g": "pop"
 },
 "Romeo Santos": {
@@ -297,6 +314,7 @@
 "g": "post-punk"
 },
 "The Lebron Brothers": {
+"c": "PR",
 "g": "salsa"
 },
 "The Rolling Stones": {
