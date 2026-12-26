@@ -182,6 +182,8 @@ def build(now, known):
                 if label:
                     sums[label] += int(a["playcount"])
             data["p"][key][name] = [{"n": n, "c": c} for n, c in sums.most_common(SHOWN)]
+        for a in data["p"][key]["ar"]:
+            a["g"] = known.get(a["n"], {}).get("g", "")
     return data
 
 
