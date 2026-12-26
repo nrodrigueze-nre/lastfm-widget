@@ -10,6 +10,7 @@
 "g": "electronic"
 },
 "Alanis Morissette": {
+"c": "CA",
 "g": "rock"
 },
 "Alberto Stylee": {
@@ -46,6 +47,7 @@
 "g": "reggaeton"
 },
 "Becky G": {
+"c": "US",
 "g": "pop"
 },
 "Binomio de Oro de América": {
@@ -59,6 +61,7 @@
 "g": "hip-hop"
 },
 "Blu Cantrell": {
+"c": "US",
 "g": "rnb"
 },
 "Boards of Canada": {
@@ -89,6 +92,7 @@
 "g": "salsa"
 },
 "Cabas": {
+"c": "CO",
 "g": "pop"
 },
 "Calle 13": {
@@ -104,6 +108,7 @@
 "g": "tango"
 },
 "Carlos Vives": {
+"c": "CO",
 "g": "vallenato"
 },
 "Celia Cruz": {
@@ -114,6 +119,7 @@
 "g": "latin pop"
 },
 "Cheka": {
+"c": "PR",
 "g": "reggaeton"
 },
 "Chicago": {
@@ -137,6 +143,7 @@
 "g": "pop"
 },
 "Diomedes Díaz": {
+"c": "CO",
 "g": "vallenato"
 },
 "Don Omar": {
@@ -155,6 +162,7 @@
 "g": "new wave"
 },
 "FITO PÁEZ": {
+"c": "AR",
 "g": "rock argentino"
 },
 "Fonseca": {
@@ -187,6 +195,7 @@
 "g": "salsa"
 },
 "Jorge Celedón": {
+"c": "CO",
 "g": "vallenato"
 },
 "Juan Luis Guerra 4.40": {
@@ -199,6 +208,7 @@
 "g": "pop"
 },
 "Justin Timberlake": {
+"c": "US",
 "g": "pop"
 },
 "KAROL G": {
@@ -215,6 +225,7 @@
 "g": "pop"
 },
 "Las Pelotas": {
+"c": "AR",
 "g": "rock argentino"
 },
 "Legião Urbana": {
@@ -224,6 +235,7 @@
 "g": "rap"
 },
 "Litto Nebbia": {
+"c": "AR",
 "g": "singer-songwriter"
 },
 "Loquillo": {
@@ -293,6 +305,7 @@
 "g": "pop"
 },
 "Romeo Santos": {
+"c": "US",
 "g": "bachata"
 },
 "Rubén Blades": {
@@ -321,6 +334,7 @@
 "g": "classic rock"
 },
 "Thompson Twins": {
+"c": "GB",
 "g": "new wave"
 },
 "Tim Maia": {
@@ -333,9 +347,11 @@
 "g": "rock"
 },
 "Totó La Momposina": {
+"c": "CO",
 "g": "cumbia"
 },
 "U2": {
+"c": "IE",
 "g": "rock"
 },
 "Ultraje A Rigor": {
@@ -349,6 +365,7 @@
 "g": "salsa"
 },
 "Xavi": {
+"c": "DE",
 "g": "regional mexican"
 },
 "ZXKAI": {
