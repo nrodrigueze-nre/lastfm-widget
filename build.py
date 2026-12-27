@@ -122,6 +122,16 @@ def track_cover(artist, track, images):
     return images[key] or artist_cover(artist, images)
 
 
+def times_played(artist, track):
+    """How often the user has played this track in all, or 0 if Last.fm does not say."""
+    try:
+        found = lastfm("track.getInfo", artist=artist, track=track, username=USER, autocorrect=1).get("track", {})
+        return int(found.get("userplaycount") or 0)
+    except (RuntimeError, ValueError) as error:
+        print("no play count:", error)
+        return 0
+
+
 def pictured(function, *names):
     """A missing cover never stops the run: the widget then draws an icon."""
     try:
@@ -153,6 +163,8 @@ def build(now, known, images):
         if t.get("date"):  # the song that is playing has no date yet
             data["rec"].append({"n": t["name"], "a": name_of(t["artist"]), "i": cover(t), "t": int(t["date"]["uts"]) * 1000})
     data["rec"] = data["rec"][:SHOWN]
+    for t in data["rec"]:
+        t["k"] = times_played(t["a"], t["n"])
 
     tops = {}
     for key, period in PERIODS.items():
