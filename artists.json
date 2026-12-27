@@ -60,6 +60,9 @@
 "c": "US",
 "g": "pop"
 },
+"Billy Ocean": {
+"g": "pop"
+},
 "Binomio de Oro de América": {
 "c": "CO",
 "g": "vallenato"
@@ -203,6 +206,10 @@
 "El Gran Combo De Puerto Rico": {
 "c": "PR",
 "g": "salsa"
+},
+"Eminem": {
+"c": "US",
+"g": "rap"
 },
 "Eurythmics": {
 "c": "GB",
@@ -439,6 +446,9 @@
 "Ricchi e poveri": {
 "c": "IT",
 "g": "italian"
+},
+"Ricky Martin": {
+"g": "pop"
 },
 "Rihanna": {
 "c": "BB",
