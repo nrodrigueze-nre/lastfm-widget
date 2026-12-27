@@ -129,6 +129,7 @@
 "g": ""
 },
 "Carlos Gardel": {
+"c": "AR",
 "g": "tango"
 },
 "Carlos Vives": {
@@ -152,6 +153,7 @@
 "g": "classic rock"
 },
 "Cliff Richard": {
+"c": "GB",
 "g": "pop"
 },
 "Coldplay": {
@@ -427,6 +429,7 @@
 "g": "pop"
 },
 "Ricchi e poveri": {
+"c": "IT",
 "g": "italian"
 },
 "Rihanna": {
