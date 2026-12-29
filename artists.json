@@ -149,6 +149,9 @@
 "c": "CU",
 "g": "salsa"
 },
+"Charanga America": {
+"g": ""
+},
 "Chayanne": {
 "c": "PR",
 "g": "latin pop"
@@ -278,6 +281,7 @@
 "g": "salsa"
 },
 "Joe Jackson": {
+"c": "",
 "g": "new wave"
 },
 "Jorge Celedón": {
