@@ -53,6 +53,9 @@
 "c": "US",
 "g": "soul"
 },
+"Asia": {
+"g": "progressive rock"
+},
 "Avicii": {
 "c": "SE",
 "g": "house"
@@ -60,6 +63,10 @@
 "Bad Bunny": {
 "c": "PR",
 "g": "reggaeton"
+},
+"Bangles": {
+"c": "US",
+"g": "pop"
 },
 "Becky G": {
 "c": "US",
@@ -391,6 +398,9 @@
 "Michael Jackson": {
 "c": "US",
 "g": "pop"
+},
+"Mötley Crüe": {
+"g": "hard rock"
 },
 "Natanael Cano": {
 "c": "",
