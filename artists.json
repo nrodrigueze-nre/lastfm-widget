@@ -462,11 +462,15 @@
 "c": "US",
 "g": "salsa"
 },
+"Matchbox Twenty": {
+"g": "rock"
+},
 "Mercedes Sosa": {
 "c": "AR",
 "g": "argentina"
 },
 "Metallica": {
+"c": "US",
 "g": "heavy metal"
 },
 "Michael Jackson": {
@@ -476,6 +480,9 @@
 "Milly Quezada": {
 "c": "DO",
 "g": "merengue"
+},
+"Mr. Black": {
+"g": "italo disco"
 },
 "Mötley Crüe": {
 "c": "US",
