@@ -3,6 +3,9 @@
 "c": "",
 "g": ""
 },
+"Adolfo Echeverría": {
+"g": ""
+},
 "Adolfo Echeverría; Nury Borras": {
 "c": "",
 "g": ""
@@ -84,6 +87,9 @@
 "c": "US",
 "g": "pop"
 },
+"Billo's Caracas Boys": {
+"g": "salsa"
+},
 "Billy Ocean": {
 "c": "GB",
 "g": "pop"
@@ -95,6 +101,9 @@
 "Black": {
 "c": "GB",
 "g": "pop"
+},
+"Black Box": {
+"g": "dance"
 },
 "Black Eyed Peas": {
 "c": "US",
@@ -348,6 +357,12 @@
 "c": "US",
 "g": "noise rock"
 },
+"LA CUMBIA SOLEDEÑA": {
+"g": "world music"
+},
+"La Sonora Matancera": {
+"g": "cuba"
+},
 "Lady Gaga": {
 "c": "US",
 "g": "pop"
@@ -388,9 +403,18 @@
 "c": "AR",
 "g": "folklore argentino"
 },
+"Los Corraleros De Majagual": {
+"g": "cumbia"
+},
+"Los Diablitos": {
+"g": "vallenato"
+},
 "Los Hermanos Rosario": {
 "c": "DO",
 "g": "merengue"
+},
+"Los Niños Cantores De Navidad": {
+"g": "navidad"
 },
 "Los Pericos": {
 "c": "AR",
@@ -428,6 +452,9 @@
 "c": "US",
 "g": "pop"
 },
+"Milly Quezada": {
+"g": "merengue"
+},
 "Mötley Crüe": {
 "c": "US",
 "g": "hard rock"
@@ -435,6 +462,9 @@
 "Natanael Cano": {
 "c": "",
 "g": "corridos tumbados"
+},
+"Nelson Y Sus Estrellas": {
+"g": "salsa"
 },
 "Nine Inch Nails": {
 "c": "US",
@@ -451,6 +481,9 @@
 "Pablo Milanés": {
 "c": "CU",
 "g": "trova"
+},
+"Pastor López": {
+"g": "salsa"
 },
 "Pedro Capó": {
 "c": "PR",
