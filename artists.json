@@ -212,6 +212,7 @@
 "g": "house"
 },
 "Debbie Gibson": {
+"c": "US",
 "g": "pop"
 },
 "Diego Torres": {
@@ -371,6 +372,7 @@
 "g": "rock"
 },
 "Los Abuelos de la Nada": {
+"c": "AR",
 "g": "rock argentino"
 },
 "Los Auténticos Decadentes": {
