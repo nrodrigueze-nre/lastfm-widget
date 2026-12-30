@@ -215,6 +215,9 @@
 "c": "",
 "g": "cumbia"
 },
+"Cyndi Lauper": {
+"g": "pop"
+},
 "DJ Ikeraus": {
 "c": "BR",
 "g": "brazilian funk"
@@ -441,6 +444,9 @@
 "Luis Alberto Spinetta": {
 "c": "AR",
 "g": "rock argentino"
+},
+"Luis Fonsi": {
+"g": "pop"
 },
 "Luis Miguel": {
 "c": "MX",
@@ -689,6 +695,10 @@
 "g": "bounce funk"
 },
 "heapper; DJ Juanito": {
+"c": "",
+"g": ""
+},
+"nury borras": {
 "c": "",
 "g": ""
 },
