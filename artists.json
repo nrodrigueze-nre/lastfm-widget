@@ -88,6 +88,7 @@
 "g": "pop"
 },
 "Billo's Caracas Boys": {
+"c": "VE",
 "g": "salsa"
 },
 "Billy Ocean": {
@@ -358,6 +359,7 @@
 "g": "noise rock"
 },
 "LA CUMBIA SOLEDEÑA": {
+"c": "",
 "g": "world music"
 },
 "La Sonora Matancera": {
@@ -404,9 +406,11 @@
 "g": "folklore argentino"
 },
 "Los Corraleros De Majagual": {
+"c": "CO",
 "g": "cumbia"
 },
 "Los Diablitos": {
+"c": "CO",
 "g": "vallenato"
 },
 "Los Hermanos Rosario": {
@@ -453,6 +457,7 @@
 "g": "pop"
 },
 "Milly Quezada": {
+"c": "DO",
 "g": "merengue"
 },
 "Mötley Crüe": {
@@ -483,6 +488,7 @@
 "g": "trova"
 },
 "Pastor López": {
+"c": "VE",
 "g": "salsa"
 },
 "Pedro Capó": {
