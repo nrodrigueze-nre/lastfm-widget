@@ -209,6 +209,9 @@
 "c": "FR",
 "g": "house"
 },
+"Debbie Gibson": {
+"g": "pop"
+},
 "Diego Torres": {
 "c": "AR",
 "g": "pop"
@@ -228,6 +231,9 @@
 "Dua Lipa": {
 "c": "GB",
 "g": "pop"
+},
+"Ed Sheeran": {
+"g": "acoustic"
 },
 "El David Aguilar": {
 "c": "MX",
@@ -360,6 +366,9 @@
 "Loquillo": {
 "c": "ES",
 "g": "rock"
+},
+"Los Abuelos de la Nada": {
+"g": "rock argentino"
 },
 "Los Auténticos Decadentes": {
 "c": "AR",
