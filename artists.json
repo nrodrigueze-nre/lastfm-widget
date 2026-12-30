@@ -76,6 +76,10 @@
 "c": "PR",
 "g": "reggaeton"
 },
+"Bananarama": {
+"c": "GB",
+"g": "pop"
+},
 "Bangles": {
 "c": "US",
 "g": "pop"
@@ -206,6 +210,10 @@
 "Coldplay": {
 "c": "GB",
 "g": "rock"
+},
+"Cumbia Soledeña": {
+"c": "",
+"g": "cumbia"
 },
 "DJ Ikeraus": {
 "c": "BR",
@@ -434,6 +442,10 @@
 "c": "AR",
 "g": "rock argentino"
 },
+"Luis Miguel": {
+"c": "MX",
+"g": "boleros"
+},
 "Madonna": {
 "c": "US",
 "g": "pop"
@@ -453,6 +465,9 @@
 "Mercedes Sosa": {
 "c": "AR",
 "g": "argentina"
+},
+"Metallica": {
+"g": "heavy metal"
 },
 "Michael Jackson": {
 "c": "US",
