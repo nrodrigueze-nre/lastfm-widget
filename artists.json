@@ -199,6 +199,10 @@
 "c": "PR",
 "g": "reggaeton"
 },
+"Cher": {
+"c": "US",
+"g": "pop"
+},
 "Chicago": {
 "c": "US",
 "g": "classic rock"
@@ -294,6 +298,9 @@
 "Fruko Y Sus Tesos": {
 "c": "CO",
 "g": "salsa"
+},
+"Goo Goo Dolls": {
+"g": "rock"
 },
 "Gorillaz": {
 "c": "",
