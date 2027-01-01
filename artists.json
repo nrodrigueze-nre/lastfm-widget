@@ -145,6 +145,7 @@
 "g": "tropipop"
 },
 "Bow Wow Wow": {
+"c": "GB",
 "g": "new wave"
 },
 "Boyz II Men": {
@@ -301,6 +302,9 @@
 "c": "AR",
 "g": "rock argentino"
 },
+"FLVCKKA": {
+"g": "neoperreo"
+},
 "Fiona Apple": {
 "c": "US",
 "g": "singer-songwriter"
@@ -398,6 +402,7 @@
 "g": "noise rock"
 },
 "Kiss": {
+"c": "US",
 "g": "glam rock"
 },
 "LA CUMBIA SOLEDEÑA": {
