@@ -595,6 +595,10 @@
 "c": "GB",
 "g": "classic rock"
 },
+"ROSALÍA": {
+"c": "ES",
+"g": "pop"
+},
 "Raphy Leavitt Y Orquesta La Selecta": {
 "c": "PR",
 "g": ""
@@ -667,6 +671,10 @@
 "c": "US",
 "g": "grunge"
 },
+"Steve Winwood": {
+"c": "GB",
+"g": "classic rock"
+},
 "The Beatles": {
 "c": "GB",
 "g": "classic rock"
@@ -702,6 +710,9 @@
 "Titãs": {
 "c": "BR",
 "g": "rock"
+},
+"Tom Jones": {
+"g": "pop"
 },
 "Totó La Momposina": {
 "c": "CO",
