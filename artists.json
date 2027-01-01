@@ -47,6 +47,9 @@
 "c": "CO",
 "g": "reggaeton"
 },
+"Anibal Velasquez": {
+"g": "cumbia"
+},
 "Anitta": {
 "c": "BR",
 "g": "pop"
@@ -67,6 +70,9 @@
 "Asia": {
 "c": "GB",
 "g": "progressive rock"
+},
+"Aterciopelados": {
+"g": "rock"
 },
 "Avicii": {
 "c": "SE",
@@ -160,6 +166,9 @@
 "c": "US",
 "g": "pop"
 },
+"Buddy Holly": {
+"g": "rockabilly"
+},
 "CHUWI": {
 "c": "PR",
 "g": "salsa"
@@ -223,6 +232,9 @@
 "Coldplay": {
 "c": "GB",
 "g": "rock"
+},
+"Cristian Castro": {
+"g": "pop"
 },
 "Cumbia Soledeña": {
 "c": "",
@@ -308,9 +320,19 @@
 "c": "",
 "g": "neoperreo"
 },
+"Faithless": {
+"g": "electronic"
+},
+"Fangoria": {
+"g": "electropop"
+},
 "Fiona Apple": {
 "c": "US",
 "g": "singer-songwriter"
+},
+"Florence + the Machine": {
+"c": "",
+"g": ""
 },
 "Fonseca": {
 "c": "CO",
@@ -319,6 +341,9 @@
 "Fruko Y Sus Tesos": {
 "c": "CO",
 "g": "salsa"
+},
+"Gerardo": {
+"g": "hip hop"
 },
 "Goo Goo Dolls": {
 "c": "US",
@@ -339,6 +364,10 @@
 "Hemlocke Springs": {
 "c": "",
 "g": "indie pop"
+},
+"Hombres G": {
+"c": "ES",
+"g": "rock"
 },
 "Héctor Lavoe": {
 "c": "PR",
